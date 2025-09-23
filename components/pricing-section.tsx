@@ -7,7 +7,7 @@ import { useState } from "react"
 const plans = [
   {
     name: "Starter",
-    monthlyPrice: 29,
+    monthlyPrice: 19,
     description: "Perfect for small cafés and boutiques getting started",
     features: [
       "50 AI-generated posts per month",
@@ -20,7 +20,7 @@ const plans = [
   },
   {
     name: "Growth",
-    monthlyPrice: 99,
+    monthlyPrice: 79,
     description: "Most popular for growing businesses",
     features: [
       "200 AI-generated posts per month",
@@ -36,7 +36,7 @@ const plans = [
   },
   {
     name: "Premium",
-    monthlyPrice: 199,
+    monthlyPrice: 159,
     description: "For established brands scaling fast",
     features: [
       "Unlimited AI-generated content",

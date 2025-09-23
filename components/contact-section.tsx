@@ -75,7 +75,7 @@ export function ContactSection() {
               <h3 className="text-lg font-semibold text-white mb-2">Email Us</h3>
               <p className="text-gray-400 mb-3">Get in touch via email for detailed inquiries</p>
               <a href="mailto:hello@brandboost.ai" className="text-blue-400 hover:text-blue-300 transition-colors">
-                hello@brandboost.ai
+                brandboostai@gmail.com
               </a>
             </CardContent>
           </Card>

@@ -27,7 +27,7 @@ export default function ContactPage() {
                 <CardContent className="p-6 text-center">
                   <Mail className="w-8 h-8 text-white mx-auto mb-4" />
                   <h3 className="font-semibold text-white mb-2">Email</h3>
-                  <p className="text-gray-400 text-sm">hello@brandboostai.com</p>
+                  <p className="text-gray-400 text-sm">brandboostai@gmail.com</p>
                 </CardContent>
               </Card>
 
@@ -35,7 +35,8 @@ export default function ContactPage() {
                 <CardContent className="p-6 text-center">
                   <Phone className="w-8 h-8 text-white mx-auto mb-4" />
                   <h3 className="font-semibold text-white mb-2">Phone</h3>
-                  <p className="text-gray-400 text-sm">+1 (555) 123-4567</p>
+                  <p className="text-gray-400 text-sm">+91 7597761297</p>
+                  <p className="text-gray-400 text-sm">+91 8824976872</p>
                 </CardContent>
               </Card>
 
@@ -43,7 +44,7 @@ export default function ContactPage() {
                 <CardContent className="p-6 text-center">
                   <MapPin className="w-8 h-8 text-white mx-auto mb-4" />
                   <h3 className="font-semibold text-white mb-2">Office</h3>
-                  <p className="text-gray-400 text-sm">San Francisco, CA</p>
+                  <p className="text-gray-400 text-sm">Chittorgarh, IN</p>
                 </CardContent>
               </Card>
 
