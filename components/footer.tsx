@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 
 export function Footer() {
   return (
@@ -8,8 +9,14 @@ export function Footer() {
           {/* Brand */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-6 h-6 bg-white rounded flex items-center justify-center">
-                <span className="text-black font-bold text-xs">B</span>
+              <div className="w-8 h-8 relative">
+                <Image
+                  src="/brandboost-logo.png"
+                  alt="BrandBoost AI"
+                  width={32}
+                  height={32}
+                  className="object-contain"
+                />
               </div>
               <span className="text-white font-semibold">BRANDBOOST AI</span>
             </div>
@@ -42,6 +49,11 @@ export function Footer() {
               <li>
                 <Link href="/docs" className="text-gray-400 hover:text-white transition-colors">
                   Documentation
+                </Link>
+              </li>
+              <li>
+                <Link href="/festival-calendar" className="text-gray-400 hover:text-white transition-colors">
+                  Festival Calendar
                 </Link>
               </li>
             </ul>

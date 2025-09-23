@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Menu, X, Search } from "lucide-react"
 import Link from "next/link"
 import { SearchModal } from "./search-modal"
+import Image from "next/image"
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
@@ -17,8 +18,14 @@ export function Navigation() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center space-x-4">
               <Link href="/" className="flex items-center space-x-2">
-                <div className="w-8 h-8 bg-white rounded-md flex items-center justify-center">
-                  <span className="text-black font-bold text-sm">B</span>
+                <div className="w-10 h-10 relative">
+                  <Image
+                    src="/brandboost-logo.png"
+                    alt="BrandBoost AI"
+                    width={40}
+                    height={40}
+                    className="object-contain"
+                  />
                 </div>
                 <span className="text-white font-semibold text-lg">BRANDBOOST AI</span>
               </Link>

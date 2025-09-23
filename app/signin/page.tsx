@@ -9,6 +9,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Label } from "@/components/ui/label"
 import { Eye, EyeOff, ArrowLeft } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 export default function SignInPage() {
   const [showPassword, setShowPassword] = useState(false)
@@ -32,9 +33,7 @@ export default function SignInPage() {
               <ArrowLeft className="w-5 h-5" />
             </Link>
             <div className="flex items-center space-x-2">
-              <div className="w-6 h-6 bg-white rounded flex items-center justify-center">
-                <span className="text-black font-bold text-xs">B</span>
-              </div>
+              <Image src="/brandboost-logo.png" alt="BrandBoost AI" width={32} height={32} className="w-8 h-8" />
               <span className="text-white font-semibold">BRANDBOOST AI</span>
             </div>
           </div>
